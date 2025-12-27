@@ -1,0 +1,59 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: #1877f2;
+}
+
+input {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn {
+  background-color: #1877f2;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btns {
+  background-color: #42b72a;
+  color: white;
+  font-weight: bold;
+  width: 60%;
+  margin: 10px auto;
+  display: block;
+}
+
+.page {
+  font-size: 0.9rem;
+  color: #606770;
+  text-align: center;
+  margin-top: 20px;
+}

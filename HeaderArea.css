@@ -1,0 +1,142 @@
+/* ---------- ENTIRE PAGE ---------- */
+.HomePage {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* ---------- HEADER NAVBAR ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  height: 50px;
+  background-color: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LEFT: Logo + Search */
+.first-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo img.fbLogo {
+  width: 5%; /* bigger logo */
+  height: 5%;
+  object-fit: contain;
+}
+
+.Search {
+  display: flex;
+  align-items: center;
+  background-color: #f0f2f5;
+  padding: 0.4rem 0.6rem;
+  border-radius: 50px;
+  gap: 0.4rem;
+}
+
+.Search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.9rem;
+  width: 200px;
+}
+
+.searchIcon {
+  font-size: 1.2rem;
+  color: gray;
+}
+
+/* MIDDLE: Navigation Icons */
+.middle-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.Icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #606770;
+  transition: background-color 0.2s;
+}
+
+.Icon:hover {
+  background-color: #f0f2f5;
+}
+
+.Icon.active {
+  border-bottom: 3px solid #1877f2;
+  color: #1877f2;
+}
+
+/* RIGHT: Profile and Actions */
+.third-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.userName {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #050505;
+}
+
+.headerIcons {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.actionIcon {
+  font-size: 1.3rem;
+  padding: 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.actionIcon:hover {
+  background-color: #e4e6eb;
+}
+
+.logoutBtn {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #e4e6eb;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.logoutBtn:hover {
+  background-color: #d8dadf;
+}

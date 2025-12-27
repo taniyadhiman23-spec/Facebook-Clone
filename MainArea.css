@@ -1,0 +1,117 @@
+/* CHAT SECTION IN MAIN FEED */
+.chatSection {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chatSection h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+/* Chat friends list */
+.chatSection .chatFriends {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.chatSection .chatFriends li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.chatSection .chatFriends li:hover {
+  background-color: #f0f0f0;
+}
+
+.chatSection .chatFriends img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Chat messages area */
+.chatMessages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+}
+
+.chatMessage {
+  margin-bottom: 10px;
+  max-width: 70%;
+  padding: 8px 12px;
+  border-radius: 15px;
+  background-color: #007bff;
+  color: white;
+  align-self: flex-start;
+}
+
+.chatMessage.user {
+  background-color: #e4e6eb;
+  color: #050505;
+  align-self: flex-end;
+}
+
+/* Input area */
+.chatInput {
+  display: flex;
+  gap: 10px;
+}
+
+.chatInput input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.chatInput button {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chatInput button:hover {
+  opacity: 0.9;
+}
+
+/* Scrollbars for chat list and messages */
+.chatSection .chatFriends::-webkit-scrollbar,
+.chatMessages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chatSection .chatFriends::-webkit-scrollbar-thumb,
+.chatMessages::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
